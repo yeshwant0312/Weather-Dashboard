@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather DashBoard</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="weatherdash.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>WEATHER DASHBOARD</h1>
+      <div class="search">
+        <input type="text" class="searchbox" placeholder="Enter the city" />
+        <button class="searchicon">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+
+      <div class="currentweather">
+        <div id="currentcity">
+          <div class="city-temp">
+            <h2 class="cityname">HYDERABAD</h2>
+            <p class="temperature">
+              28°C <i class="fa-solid fa-temperature-high"></i>
+            </p>
+          </div>
+
+          <p class="description">Sunny <i class="fa-solid fa-sun"></i></p>
+          <p class="details">
+            Humidity: 60% <i class="fa-solid fa-droplet"></i>| Wind: 15 km/h<i
+              class="fa-solid fa-wind"
+            ></i>
+          </p>
+        </div>
+      </div>
+
+      <div class="forecast">
+  <h2>5 Days Forecast</h2>
+  <div id="forecast5" class="forecards"></div>
+</div>
+
+      
+      <div class="error"></div>
+    </div>
+    <script src="weather.js"></script>
+  </body>
+</html>
